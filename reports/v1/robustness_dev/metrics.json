@@ -1,0 +1,15 @@
+{
+    "version": "v1",
+    "dataset": "robustness_dev",
+    "threshold": 0.46625925465342294,
+    "observations": 184,
+    "metrics": {
+        "observations": 184,
+        "recall": 0.9782608695652174,
+        "fpr": null,
+        "true_negatives": 0,
+        "false_positives": 0,
+        "false_negatives": 4,
+        "true_positives": 180
+    }
+}

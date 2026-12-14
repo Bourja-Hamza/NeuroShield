@@ -1,0 +1,20 @@
+{
+    "version": "v2",
+    "dataset": "validation",
+    "threshold": 0.6590193509799094,
+    "observations": 650,
+    "metrics": {
+        "accuracy": 0.9769230769230769,
+        "precision": 0.9617486338797814,
+        "recall": 0.9565217391304348,
+        "f1": 0.9591280653950953,
+        "roc_auc": 0.9856083224482179,
+        "average_precision": 0.9625886076046553,
+        "fpr": 0.015021459227467811,
+        "fnr": 0.043478260869565216,
+        "true_negatives": 459,
+        "false_positives": 7,
+        "false_negatives": 8,
+        "true_positives": 176
+    }
+}

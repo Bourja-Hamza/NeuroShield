@@ -1,0 +1,7 @@
+scenario,observations,sessions,duration_seconds
+browsing,356,3,360.0052
+development,347,4,368.36
+file_activity,651,7,660.0932
+file_burst,348,3,360.0576
+idle,401,4,420.0228
+network_scan,350,3,360.0076
